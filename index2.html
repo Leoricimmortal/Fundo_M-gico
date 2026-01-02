@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundo Mágico IA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/Estilos.css">
+</head>
+<body>
+    <header>
+        <h1>✨ Fundo Mágico</h1>
+        <p class="subtitle">
+            Transforme suas ideias em backgrounds incríveis com o poder da IA.<br>
+            Descreva o que você imagina e veja a magia acontecer!!
+        </p>
+    </header>
+
+    <main>
+        <section class="card main-card">
+            <h2>Descreva o background que você deseja</h2>
+            <div class="form-group">
+                <textarea 
+                    id="description" 
+                    placeholder="Ex: Um oceano tropical ao pôr do sol, com tons de laranja e azul"
+                    rows="5"
+                ></textarea>
+                <button id="generate-btn" class="btn-magic">
+                    <span id="btn-text">✨ Gerar Background Mágico</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Seção de códigos (inicialmente oculta) -->
+        <section id="code-output" class="code-grid">
+            <!-- Bloco do código HTML -->
+            <div class="code-block">
+                <div class="code-header">
+                    <h3>Código HTML</h3>
+                    <button class="copy-btn" data-copy="html">Copiar</button>
+                </div>
+                <div class="code-content">
+                    <pre><code id="html-code"><!-- O código HTML vai aparecer aqui --></code></pre>
+                </div>
+            </div>
+
+            <!-- Bloco do código CSS -->
+            <div class="code-block">
+                <div class="code-header">
+                    <h3>Código CSS</h3>
+                    <button class="copy-btn" data-copy="css">Copiar</button>
+                </div>
+                <div class="code-content">
+                    <pre><code id="css-code"><!-- O código CSS vai aparecer aqui --> </code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dica -->
+        <div id="dica" class="dica-box">
+            <strong>💡 Dica:</strong> Experimente: "oceano tropical", "pôr do sol vibrante", "floresta mística", "fogo intenso"
+        </div>
+    </main>
+
+    <script src="js/script2.js"></script>
+</body>
+</html>
